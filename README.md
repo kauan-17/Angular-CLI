@@ -1,5 +1,3 @@
-![Thumbnail](./thumb.png)
-
 # Organo
 
 O Organo é um aplicativo organizador de leituras que permite listar livros, incluindo informações como título, autoria, imagem e gênero.
@@ -25,10 +23,6 @@ O desenvolvimento do projeto utilizou as seguintes técnicas e tecnologias:
 `Controle de Fluxo`: Uso de @if e @for para controlar a exibição e iteração de elementos na interface.
 
 `Inputs com Signals`: Comunicação eficiente entre componentes utilizando a API de Signals.
-
-## 📁 Link do Figma
-
-Você pode [acessar o figma do projeto aqui](https://www.figma.com/community/file/1459296356400633021).
 
 ## 🛠️ Abrir e rodar o projeto
 
